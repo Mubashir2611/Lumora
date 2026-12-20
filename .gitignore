@@ -1,0 +1,58 @@
+# Python / virtual environments
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Environment files (never commit real secrets)
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Local data / generated files
+chroma_db/
+data/
+uploads/
+backups/
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.sql.gz
+
+# Local credentials and certificates
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependency lock files
+requirements-lock.txt
+poetry.lock
+Pipfile.lock
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Diagnostic / maintenance scripts (do not commit — destructive or dev-only)
+diagnose.py
+fix_authors.py
+clear_chroma.py
